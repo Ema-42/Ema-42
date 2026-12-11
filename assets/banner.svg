@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Emanuel Chusgo - Backend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12161c"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5a0"/>
+      <stop offset="1" stop-color="#00d9f5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#00d9f5" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00d9f5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="900" height="260" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="260" fill="url(#bg)"/>
+    <rect width="900" height="260" fill="url(#glow)"/>
+
+    <!-- accent line -->
+    <rect x="60" y="62" width="48" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="60" y="95" font-size="13" font-weight="600" letter-spacing="4" fill="#00f5a0">BACKEND DEVELOPER</text>
+
+      <text x="58" y="156" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="-1">Emanuel Chusgo</text>
+
+      <text x="60" y="190" font-size="18" font-weight="400" fill="#8b949e">Ingeniero de Sistemas  ·  Microservicios, DevOps e IA</text>
+
+      <line x1="60" y1="214" x2="840" y2="214" stroke="#21262d"/>
+
+      <text x="60" y="238" font-size="13" fill="#6e7681" letter-spacing="1">NestJS   /   TypeScript   /   PostgreSQL   /   Docker   /   Redis   /   NATS   /   n8n</text>
+    </g>
+
+    <animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="14" fill="none" stroke="#21262d"/>
+</svg>
